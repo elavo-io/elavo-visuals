@@ -3,7 +3,7 @@ Name=Elavo
 Comment=Elavo icons
 Inherits=Adwaita,hicolor
 Example=org.gnome.Nautilus
-Directories=16x16/apps,16x16/places,22x22/apps,22x22/places,24x24/apps,24x24/places,32x32/apps,32x32/places,48x48/apps,48x48/places,56x56/apps,56x56/places,64x64/apps,64x64/places,128x128/apps,128x128/places,256x256/apps,256x256/places,512x512/apps,512x512/places,symbolic/apps,symbolic/actions
+Directories=16x16/apps,16x16/places,16x16/status,22x22/apps,22x22/places,22x22/status,24x24/apps,24x24/places,24x24/status,32x32/apps,32x32/places,32x32/status,48x48/apps,48x48/places,48x48/status,56x56/apps,56x56/places,56x56/status,64x64/apps,64x64/places,64x64/status,128x128/apps,128x128/places,128x128/status,256x256/apps,256x256/places,256x256/status,512x512/apps,512x512/places,512x512/status,symbolic/apps,symbolic/actions
 
 # Exported from the 1024px masters in assets/icons/1024. GTK loads the
 # nearest of these instead of scaling a 1024px file. 56 is the dock's
@@ -19,6 +19,11 @@ Size=16
 Type=Fixed
 Context=Places
 
+[16x16/status]
+Size=16
+Type=Fixed
+Context=Status
+
 [22x22/apps]
 Size=22
 Type=Fixed
@@ -28,6 +33,11 @@ Context=Applications
 Size=22
 Type=Fixed
 Context=Places
+
+[22x22/status]
+Size=22
+Type=Fixed
+Context=Status
 
 [24x24/apps]
 Size=24
@@ -39,6 +49,11 @@ Size=24
 Type=Fixed
 Context=Places
 
+[24x24/status]
+Size=24
+Type=Fixed
+Context=Status
+
 [32x32/apps]
 Size=32
 Type=Fixed
@@ -48,6 +63,11 @@ Context=Applications
 Size=32
 Type=Fixed
 Context=Places
+
+[32x32/status]
+Size=32
+Type=Fixed
+Context=Status
 
 [48x48/apps]
 Size=48
@@ -59,6 +79,11 @@ Size=48
 Type=Fixed
 Context=Places
 
+[48x48/status]
+Size=48
+Type=Fixed
+Context=Status
+
 [56x56/apps]
 Size=56
 Type=Fixed
@@ -68,6 +93,11 @@ Context=Applications
 Size=56
 Type=Fixed
 Context=Places
+
+[56x56/status]
+Size=56
+Type=Fixed
+Context=Status
 
 [64x64/apps]
 Size=64
@@ -79,6 +109,11 @@ Size=64
 Type=Fixed
 Context=Places
 
+[64x64/status]
+Size=64
+Type=Fixed
+Context=Status
+
 [128x128/apps]
 Size=128
 Type=Fixed
@@ -88,6 +123,11 @@ Context=Applications
 Size=128
 Type=Fixed
 Context=Places
+
+[128x128/status]
+Size=128
+Type=Fixed
+Context=Status
 
 [256x256/apps]
 Size=256
@@ -99,6 +139,11 @@ Size=256
 Type=Fixed
 Context=Places
 
+[256x256/status]
+Size=256
+Type=Fixed
+Context=Status
+
 [512x512/apps]
 Size=512
 Type=Fixed
@@ -108,6 +153,11 @@ Context=Applications
 Size=512
 Type=Fixed
 Context=Places
+
+[512x512/status]
+Size=512
+Type=Fixed
+Context=Status
 
 [symbolic/apps]
 Size=16
